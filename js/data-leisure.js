@@ -1,292 +1,292 @@
-// 课后时间数据 - 自动生成于 2026-12-05 09:53
+// 课后时间数据 - 自动生成于 2026-12-06 09:32
 // 数据来源：B站热门视频 + 小宇宙播客榜单
 const leisureData = {
-  updateTime: '2026-12-05 09:53',
+  updateTime: '2026-12-06 09:32',
   bilibili: [
   {
-    "bvid": "BV147kWzTEkh",
-    "title": "嵌 套 机 枪",
-    "desc": "制作：@童话小责  \n感谢：@致明笑笑   帮忙\nBGM：@Waterflame音乐   【Waterflame】Glorious Morning 2 Av832265510",
-    "pic": "http://i2.hdslb.com/bfs/archive/5fc3453e127652fac75ceccbb9c6b8f6738e5873.jpg",
-    "duration": 379,
+    "bvid": "BV1sF1rzWERJ",
+    "title": "网络热传生物鉴定 第66期",
+    "desc": "",
+    "pic": "http://i1.hdslb.com/bfs/archive/e35f8ab8919b122ee07846759a6e11ac055cbe52.jpg",
+    "duration": 810,
     "owner": {
-      "name": "童话小责",
-      "face": "https://i2.hdslb.com/bfs/face/26136a9629c704fd70559c925a5f020a487fe6fb.jpg"
+      "name": "无穷小亮的科普日常",
+      "face": "http://i0.hdslb.com/bfs/face/6de12181ed59518fc7beff2046fb3218d50206cc.jpg"
     },
     "stat": {
-      "view": 2000480,
-      "like": 50729,
-      "danmaku": 738
-    },
-    "tname": "单机游戏",
-    "pubdate": 1796364788,
-    "rcmd_reason": ""
-  },
-  {
-    "bvid": "BV1UVkHzwEEj",
-    "title": "请回到你日常生活的城市，与他相见……【世界之外 | 此情久长】",
-    "desc": "这是你日常居住的城市。\n学习、工作、 生活……一切如旧。\n\n直到日夜思念的面孔，出现在你的世界里—— \n似是不期而来，又像命中注定。\n此情此景，朝朝暮暮，爱终会让有情人相遇……\n\n🏙12月9日，请回到城市中，继续你的现实日程……\n\n🏙12月9日更新后 - 12月30日03:59，「此情久长世界之间」同步开启，玩家可使用“此情久长空间碎片”和“万能空间碎片”进行感召。\n\n“朝暮共盼再相逢”",
-    "pic": "http://i2.hdslb.com/bfs/archive/92f4416c7c388d17210aacd908e66ac1152029b5.jpg",
-    "duration": 128,
-    "owner": {
-      "name": "世界之外官方",
-      "face": "https://i1.hdslb.com/bfs/face/f088075699c0b408cd0ee53220ef89a39d78cc70.jpg"
-    },
-    "stat": {
-      "view": 866196,
-      "like": 6557,
-      "danmaku": 423
+      "view": 210902,
+      "like": 29179,
+      "danmaku": 3167
     },
     "tname": "出行",
-    "pubdate": 1796356800,
+    "pubdate": 1796544000,
     "rcmd_reason": ""
   },
   {
-    "bvid": "BV1ZVkezSESc",
-    "title": "【GTA6播客】已婚人士觉得gta6是有优点的（下）",
-    "desc": "玩GTA最重要的就是做自己想做的事情",
-    "pic": "http://i1.hdslb.com/bfs/archive/2891aef11e8acd540fdca444c513332aa6b8f5ac.jpg",
-    "duration": 3617,
+    "bvid": "BV1YF1QzPEQv",
+    "title": "告诉两个豆包对面是假豆包，看谁能最先拆穿对方",
+    "desc": "-",
+    "pic": "http://i2.hdslb.com/bfs/archive/f0f4a0c447e9b36b2a1df6b58a1153606438c721.jpg",
+    "duration": 184,
     "owner": {
-      "name": "STN工作室",
-      "face": "https://i2.hdslb.com/bfs/face/5bc1308ef3ac8eed73ed98ad4770f960547688d3.jpg"
+      "name": "王高兴A",
+      "face": "https://i0.hdslb.com/bfs/face/f0679716bfaa34da6adc9d330daf4e6bea22eec3.jpg"
     },
     "stat": {
-      "view": 125567,
-      "like": 9968,
-      "danmaku": 1741
+      "view": 3092902,
+      "like": 38674,
+      "danmaku": 677
     },
-    "tname": "预告·资讯",
-    "pubdate": 1796458247,
-    "rcmd_reason": "人气飙升"
+    "tname": "数码",
+    "pubdate": 1796288400,
+    "rcmd_reason": ""
   },
   {
-    "bvid": "BV1Wgk4zzEPZ",
-    "title": "【独家】《凡人修仙传之慕兰之战》第27集【总第203集】",
-    "desc": "每周六中午11:00，bilibili独家呈现",
-    "pic": "http://i0.hdslb.com/bfs/archive/57b97f1f09f96339e58c16cc91795f3f29bfe0c9.jpg",
-    "duration": 1278,
+    "bvid": "BV1Deksz5ExM",
+    "title": "【抢先版】别人政客忙着捞选票， 我刷民生顺便狂赚美金!!!",
+    "desc": "",
+    "pic": "http://i0.hdslb.com/bfs/archive/265aa3776ecff911850ac1cd53aab7a90cc24103.jpg",
+    "duration": 14047,
+    "owner": {
+      "name": "星祈动漫",
+      "face": "https://i0.hdslb.com/bfs/face/f0cab05d7f1e320399e3686da90fa129f770fd7b.jpg"
+    },
+    "stat": {
+      "view": 1678728,
+      "like": 40786,
+      "danmaku": 388
+    },
+    "tname": "国产原创相关",
+    "pubdate": 1796386003,
+    "rcmd_reason": ""
+  },
+  {
+    "bvid": "BV1B3kazVEEx",
+    "title": "【独家】牧神记 第112集 陷阱",
+    "desc": "银盔舆图寻无忧，陷阱深藏路渺茫",
+    "pic": "http://i0.hdslb.com/bfs/archive/2105db4dff67fa6b920ed9d57d39d7d0628eac98.png",
+    "duration": 1297,
     "owner": {
       "name": "哔哩哔哩国创",
       "face": "https://i2.hdslb.com/bfs/face/ae8149db0fe146563cdbf7ff346eb9bb3dc25a12.jpg"
     },
     "stat": {
-      "view": 3039842,
-      "like": 87414,
-      "danmaku": 65315
+      "view": 1365153,
+      "like": 19606,
+      "danmaku": 4483
     },
     "tname": "国产动画",
-    "pubdate": 1796439602,
+    "pubdate": 1796526001,
+    "rcmd_reason": ""
+  },
+  {
+    "bvid": "BV1nkCwzeE8W",
+    "title": "当山东话说唱遇到山东炒鸡——《勾芡的炒鸡》【新世代音乐人】",
+    "desc": "完整版啊这是",
+    "pic": "http://i0.hdslb.com/bfs/archive/8cb426fbd32659f942953ae9e9efea364f7390e2.jpg",
+    "duration": 112,
+    "owner": {
+      "name": "小思孩子啊",
+      "face": "https://i0.hdslb.com/bfs/face/f538e5050272686c533ea7638affa0ec9ed71563.jpg"
+    },
+    "stat": {
+      "view": 601458,
+      "like": 48580,
+      "danmaku": 125
+    },
+    "tname": "搞笑",
+    "pubdate": 1796477400,
+    "rcmd_reason": ""
+  },
+  {
+    "bvid": "BV1rpCAzTECz",
+    "title": "白墙的反光有 20000 尼特，而最亮的屏幕只有……",
+    "desc": "当你在太阳底下掏出手机，屏幕上内容还看得清吗？\n屏幕诞生了这么久，早就是一项成熟的技术了。曲面屏、折叠屏，这些曾经充满未来感的屏幕，也都已经成为现实。但是亮度，这个屏幕最基础的指标，一直是痛点，单纯把屏幕做更亮，到底难在哪里？",
+    "pic": "http://i0.hdslb.com/bfs/archive/2c6bd890548d39a8f3be3d404e91002a8d38b104.jpg",
+    "duration": 838,
+    "owner": {
+      "name": "老奇好好奇",
+      "face": "https://i1.hdslb.com/bfs/face/9f3e54f6d9a436f0e5aea34fb25477b17068ff63.jpg"
+    },
+    "stat": {
+      "view": 291355,
+      "like": 10885,
+      "danmaku": 276
+    },
+    "tname": "科学科普",
+    "pubdate": 1796526000,
+    "rcmd_reason": ""
+  },
+  {
+    "bvid": "BV1ezkhzKECA",
+    "title": "我去了趟琉球，怎么到处都是汉字啊？？",
+    "desc": "琉球篇剪完了。汉字文化圈本算小众，琉球就更冷门了，我对这期视频数据不抱很大希望。但一年半前既然夸下海口要做这个完全没有自媒体涉猎的系列——于是再困难(哪怕几乎接不到商单），也竭尽所能把视频拍好。回顾这段漫长的旅途，从越南到韩国，从日本到琉球，我足矣讲对得起观众，亦无愧于良心。诸君可以奖励我两个不要钱的硬币吗？\n今年好累啊，真是做了好多内容呀！鉴赏了《种树郭橐驼传》《病梅馆记》朝鲜汉诗、日本汉诗、琉球汉诗，也原创了《冲天歌》《过广岛咏怀》《没有记忆的海屿》等拙作。或许都不赖吧？\n上个月我27岁了，我已经比王",
+    "pic": "http://i1.hdslb.com/bfs/archive/9f097084a5af3086616599ca4d3f17a237b4c06d.jpg",
+    "duration": 1912,
+    "owner": {
+      "name": "有山先生",
+      "face": "https://i1.hdslb.com/bfs/face/2991fb4983518ab32f80f9c488d8d3946a93f1a3.jpg"
+    },
+    "stat": {
+      "view": 1263993,
+      "like": 95998,
+      "danmaku": 5472
+    },
+    "tname": "人文历史",
+    "pubdate": 1796461200,
     "rcmd_reason": "百万播放"
   },
   {
-    "bvid": "BV1hjkxz1E4x",
-    "title": "全网首发《雨爱》活司凤版⚡现代最燃vs史上最燃⚡【新宿决战完整版】",
-    "desc": "花了几天时间完成了这首活凤版的remix，我是比较满意的，歌曲旋律和节奏还对应新宿决战的节奏进行了改编，完美收尾。\n视频素材来源于NinjaristicNinja，KUGISAAKI，JovzkicAnimation，zinksooo，Notl，VFXKANEKI，Henriku等外网作者。\n视频剪辑，歌曲remix均为本人",
-    "pic": "http://i0.hdslb.com/bfs/archive/79253433120e75a9ef8d5bd5c8d97ba34cc0375d.jpg",
-    "duration": 238,
+    "bvid": "BV1VwkYzuEnY",
+    "title": "《G T A : 上 海》",
+    "desc": "建议零售价：310元",
+    "pic": "http://i2.hdslb.com/bfs/archive/25677b101af698ae108358ed1778ab8e321ea749.jpg",
+    "duration": 120,
     "owner": {
-      "name": "BLUE屿蓝",
-      "face": "https://i0.hdslb.com/bfs/face/b9c864ff69a4d7585e657832602ee19e53ee8d6f.jpg"
+      "name": "册那队长",
+      "face": "https://i0.hdslb.com/bfs/face/2f03d6f1de4adfe9eed995d0a00f3a4cba09a5f5.jpg"
     },
     "stat": {
-      "view": 638797,
-      "like": 73530,
-      "danmaku": 1517
+      "view": 2378018,
+      "like": 107489,
+      "danmaku": 1055
     },
-    "tname": "MAD·AMV",
-    "pubdate": 1796378450,
-    "rcmd_reason": "7万点赞"
-  },
-  {
-    "bvid": "BV1qckxzdEdz",
-    "title": "肥鱼，你校园跑怎么跑出第一宇宙速度的？【人和肥鱼07】【AI演绎小剧场】",
-    "desc": "再见了seedance2.5，我大概一会儿就会忘了你吧。\n换上了magi2制作的，好清晰！\n希望大家喜欢！\n形象来自@ZipZipPipe  @这个刀子真甜  \n配音@冬绫Ayako  \n登场人物都是我的室友！\n健身狂小鸟游，二次元浩宇以及胖胖老莫！\n毕业后再一次与他们重逢的故事！",
-    "pic": "http://i2.hdslb.com/bfs/archive/073b0f7cdb666ab05c4816282f1cf4fa2876c7da.jpg",
-    "duration": 187,
-    "owner": {
-      "name": "双叶吸咖喱",
-      "face": "https://i0.hdslb.com/bfs/face/2719c95ad41e26f745fe423822b9f802b97a33bf.jpg"
-    },
-    "stat": {
-      "view": 1094362,
-      "like": 58976,
-      "danmaku": 345
-    },
-    "tname": "日常",
-    "pubdate": 1796378400,
+    "tname": "小剧场",
+    "pubdate": 1796470841,
     "rcmd_reason": "百万播放"
   },
   {
-    "bvid": "BV1Uo1hzeEwF",
-    "title": "循环歌单|《钢铁意志の小曲》Call your name",
+    "bvid": "BV1A1kpzFEUC",
+    "title": "《白银之城》公测前瞻特别节目回顾",
+    "desc": "《白银之城》公测前瞻特别节目现已结束，感谢各位侦探的观看！\n本次节目的奖励兑换码有效期为公测开启后 — 12月21日23:59，侦探们请注意及时兑换。\n\n《白银之城》将于2026年12月14日全球同步开启公测，预下载将于12月11日正式开启！\n\n----------------------------------\n▍「疑案开幕」预抽卡活动开启中\n参与网页活动邀请好友预约，即可领取专属游戏道具、更有机会抽5080显卡~\n点击参与>>>https://www.bilibili.com/blackboard/e",
+    "pic": "http://i2.hdslb.com/bfs/archive/36adbb956d1ddf0d2247691b0cf36a9098d7fe09.jpg",
+    "duration": 4210,
+    "owner": {
+      "name": "白银之城",
+      "face": "https://i0.hdslb.com/bfs/face/3363af2fc3f0dd891ea4674c0ae1b8bfd79f51d2.jpg"
+    },
+    "stat": {
+      "view": 1586060,
+      "like": 27648,
+      "danmaku": 5601
+    },
+    "tname": "单机游戏",
+    "pubdate": 1796473800,
+    "rcmd_reason": ""
+  },
+  {
+    "bvid": "BV11k1CzaEBZ",
+    "title": "【独家】《灵笼:落子无悔》前瞻PV",
+    "desc": "灾难并未结束人类的故事，反将人类推向更深的未知。命运的棋局已然展开，马克将如何抉择?当复活挚爱的希望与人类存续的危机交织，个体与集体、情感与生存的博弈，再度将众人推向存亡之阈,面对吞噬一切的灾变，这一次，人类能否冲破桎梏，为文明落下无悔的一子?",
+    "pic": "http://i1.hdslb.com/bfs/archive/671bc140d8a97a8b47784bf4e52151672a16c589.png",
+    "duration": 1049,
+    "owner": {
+      "name": "灵笼",
+      "face": "https://i1.hdslb.com/bfs/face/fce6667f08e1f412aa0620e2b419509111091929.jpg"
+    },
+    "stat": {
+      "view": 1482505,
+      "like": 82973,
+      "danmaku": 23964
+    },
+    "tname": "资讯",
+    "pubdate": 1796478002,
+    "rcmd_reason": "百万播放"
+  },
+  {
+    "bvid": "BV1uNkhzbEDv",
+    "title": "我发明了足以改变FPS历史的新式双拉技巧【Y轴双拉】",
+    "desc": "每天下午6点30左右都会开播，感兴趣可以来看看：http://live.bilibili.com/22965077\n上期传送门：BV1ct1JzREuK\n关注小查喵每周五更新喵，爱你喵\n哦对了，再发布一条牛逼评论，即可加入视屏末尾牛逼读评论节目！滴滴得得",
+    "pic": "http://i0.hdslb.com/bfs/archive/53e439fc24111e04d16167940ed7964a14e51c5b.jpg",
+    "duration": 205,
+    "owner": {
+      "name": "一只小查拉",
+      "face": "https://i2.hdslb.com/bfs/face/85edaedcc8227e2ff6c395d390634b6d20be01c0.jpg"
+    },
+    "stat": {
+      "view": 630213,
+      "like": 37615,
+      "danmaku": 277
+    },
+    "tname": "网络游戏",
+    "pubdate": 1796443500,
+    "rcmd_reason": ""
+  },
+  {
+    "bvid": "BV1GmkWz1EAQ",
+    "title": "#手工制作绘本 我的第四本《狼笑了》 #改编 #寓言故事 #原创绘画 #生命是什么",
     "desc": "-",
-    "pic": "http://i2.hdslb.com/bfs/archive/7582b4944467d1f4bd6040b87d660ed633870d42.jpg",
-    "duration": 3129,
+    "pic": "http://i2.hdslb.com/bfs/archive/3cb330c0636561503f63d6948ddf158441775c94.jpg",
+    "duration": 425,
     "owner": {
-      "name": "XFinds寻宝",
-      "face": "https://i0.hdslb.com/bfs/face/d2a7e167ab7fd7d1d66e49b918233faf765690a3.jpg"
+      "name": "XS王棕棕",
+      "face": "https://i1.hdslb.com/bfs/face/fb3e7da6cef6e7a2ad38f2a003236b86bdb2def8.jpg"
     },
     "stat": {
-      "view": 1511639,
-      "like": 22552,
-      "danmaku": 86
+      "view": 1451776,
+      "like": 184109,
+      "danmaku": 1162
     },
-    "tname": "乐评盘点",
-    "pubdate": 1796086534,
-    "rcmd_reason": ""
-  },
-  {
-    "bvid": "BV1t7kWzTEGk",
-    "title": "【胀相无伤宿傩】看好了，这就是你们的大哥！【B站AI创造公开赛】",
-    "desc": "看好了，这就是你们的大哥！\n点击即玩《宇宙无敌超级霹雳咒术回战》：https://www.bilibili.com/toy/3avpeuj9fIhdehr3/index.html",
-    "pic": "http://i1.hdslb.com/bfs/archive/6fd5a9434399466640739d312a856a91a2aeddda.jpg",
-    "duration": 147,
-    "owner": {
-      "name": "超绝可爱无邪酱",
-      "face": "https://i1.hdslb.com/bfs/face/3c811ff4ff9bb0156efb827c8e9e917045c104b0.jpg"
-    },
-    "stat": {
-      "view": 112846,
-      "like": 41790,
-      "danmaku": 326
-    },
-    "tname": "单机游戏",
-    "pubdate": 1796443200,
-    "rcmd_reason": ""
-  },
-  {
-    "bvid": "BV1awkHzzE9Y",
-    "title": "【纪录片】守护解放西·传承季 第3集 停！越界了",
-    "desc": "本期三个案件：1、男子为了交往半个月的女友脑自杀后续火速和好；2、一女子报警男友强奸实则是为了引出对方为自己怀孕负责，但男友拒绝负责并发表渣男言论；3、一男子喝醉酒暴打路边唱歌的歌手而被该歌手的直播间全程直播出去了。",
-    "pic": "http://i2.hdslb.com/bfs/archive/e8e52da95b9c5ff1fe1726e533e3b786a6b7bafb.jpg",
-    "duration": 2768,
-    "owner": {
-      "name": "哔哩哔哩纪录片",
-      "face": "https://i2.hdslb.com/bfs/face/d655b5efeb97cb4ca5d4926bc53cddee66f429a5.jpg"
-    },
-    "stat": {
-      "view": 1671986,
-      "like": 6477,
-      "danmaku": 9674
-    },
-    "tname": "社会·美食·旅行",
-    "pubdate": 1796385601,
-    "rcmd_reason": ""
-  },
-  {
-    "bvid": "BV1gYkpzME33",
-    "title": "在B站就能玩到的爆破和搜打撤，点击即玩！【B站AI创造公开赛】",
-    "desc": "全程使用Claude Fable 5.2开发~\n三连+关注即可畅玩所有模式！\n游玩链接：https://www.bilibili.com/toy/potatoepic",
-    "pic": "http://i1.hdslb.com/bfs/archive/bf206508460dea54520b6cf3432d466bdc50ba24.jpg",
-    "duration": 185,
-    "owner": {
-      "name": "土豆味小哲",
-      "face": "https://i1.hdslb.com/bfs/face/a01b6deee96600627b83f8534eea1bb7b80e43df.jpg"
-    },
-    "stat": {
-      "view": 332781,
-      "like": 83547,
-      "danmaku": 423
-    },
-    "tname": "单机游戏",
-    "pubdate": 1796375100,
-    "rcmd_reason": "8万点赞"
-  },
-  {
-    "bvid": "BV1saktzVEHi",
-    "title": "直播回顾 | 年度前瞻·破界发布会",
-    "desc": "风起破界，江湖新程。\n诚邀诸位游侠一同解锁二周年与2027年度爆料。",
-    "pic": "http://i1.hdslb.com/bfs/archive/405450b6e465937964c9c7b2c6e9b3190bb6a572.jpg",
-    "duration": 2055,
-    "owner": {
-      "name": "燕云十六声官方",
-      "face": "https://i0.hdslb.com/bfs/face/4a2550ebcd14c456bce4ad423d35082afde073f6.jpg"
-    },
-    "stat": {
-      "view": 701011,
-      "like": 21911,
-      "danmaku": 756
-    },
-    "tname": "影视剪辑",
-    "pubdate": 1796439000,
-    "rcmd_reason": ""
-  },
-  {
-    "bvid": "BV1mVkyz8EvQ",
-    "title": "【虎纹章鱼】哈基米音乐官方实录来啦！！",
-    "desc": "既然你们都在全网找表情包，我们放弃了，直接开源了，大家一块乐呵吧\n\n本视频为「十年之期已到」音乐会现场返场片段\n再次感谢@虎纹章鱼  老师的精彩演唱，不仅是让观众，也是让我们这个团在第十年的同好乐团认识到了：我们这个靠“整活”起家的乐团还能够让大家一起快快乐乐的坚持这条路线继续奔赴下一个十年。",
-    "pic": "http://i2.hdslb.com/bfs/archive/af455041cd4e2bf8bb62fb2cf958c8c960d4ce9a.jpg",
-    "duration": 244,
-    "owner": {
-      "name": "星玖交响管乐团",
-      "face": "https://i0.hdslb.com/bfs/face/5d62fa5df81cdabf5e5bb8b664e2487473d51770.jpg"
-    },
-    "stat": {
-      "view": 2408188,
-      "like": 162745,
-      "danmaku": 733
-    },
-    "tname": "日常",
-    "pubdate": 1796295964,
+    "tname": "绘画",
+    "pubdate": 1796388329,
     "rcmd_reason": "百万播放"
   },
   {
-    "bvid": "BV1TCkszuECs",
-    "title": "第一次来俄罗斯，被陌生人邀请去家里住？",
-    "desc": "",
-    "pic": "http://i0.hdslb.com/bfs/archive/67bb16f9f5bf84fda1335ea8e387e9b818c268c7.jpg",
-    "duration": 820,
+    "bvid": "BV1MXkYzNEZD",
+    "title": "评论区摄影大赛仙班篇开启，虽迟但到，欢迎投稿好的作品会让更多人看到",
+    "desc": "-",
+    "pic": "http://i0.hdslb.com/bfs/archive/000a2f3b0dc26e492c73a3bee1b784a8afc738b1.jpg",
+    "duration": 83,
     "owner": {
-      "name": "拉宏桑",
-      "face": "https://i0.hdslb.com/bfs/face/047b747ba0f47353b312a89b4216a04f035ad316.jpg"
+      "name": "摄影恩哥",
+      "face": "https://i0.hdslb.com/bfs/face/b497e49b5418b6c0cc18f5f3d80c6c08a1048d5c.jpg"
     },
     "stat": {
-      "view": 698482,
-      "like": 66851,
-      "danmaku": 3558
+      "view": 769555,
+      "like": 134765,
+      "danmaku": 446
     },
     "tname": "日常",
-    "pubdate": 1796379506,
-    "rcmd_reason": "6万点赞"
+    "pubdate": 1796462372,
+    "rcmd_reason": "13万点赞"
   },
   {
-    "bvid": "BV188kazcENK",
-    "title": "你的宠物可能早已经被替换了！小心伪生物！",
-    "desc": "游戏：Adopt Me Please\n游戏虽然短，但氛围做的很到位，文笔很不错！\n喜欢本期内容！欢迎各位点赞！投币！充电！",
-    "pic": "http://i1.hdslb.com/bfs/archive/8e91fe994f82aba98daada3ced9507f606d2d9de.jpg",
-    "duration": 5345,
+    "bvid": "BV1Y5CwzXEMk",
+    "title": "【ZYL】挽昼，新生之结65000分/绝境库萨里库44730",
+    "desc": "这次使用的是21挽昼10福福（精3齿轮）11知更鸟的队伍～\n‌\n挽昼的驱动盘方面，建议优先保证暴击率堆到128%；\n尝试了一下潜能激发后的福福，换了新的击破盘赤翼夜曲；\n刚好也刷到了不带专属音擎的凹分视频，研究了下排轴~所以这次我也尝试下10配置的福福~\n‌\n这次危局的细节方面，新生之结这个boss会更注重黄光的处理，要多用妈妈来弹刀，要注意连续黄光的时候不要贪支援突击！漏黄光可能会打不出部位破坏，吃不满房间buff！\n尝试过失衡双投枪的流程，最终还是选择了比较丝滑的双连携的流程～ 凹分小巧思：二段Q最好",
+    "pic": "http://i0.hdslb.com/bfs/archive/74181d38b193c367d5dd9a2d4f3cd2b9c369da9e.jpg",
+    "duration": 530,
     "owner": {
-      "name": "与山0v0",
-      "face": "https://i2.hdslb.com/bfs/face/1dd429855a968c9d22b8ccc000a7aaabe8dbc201.jpg"
+      "name": "Z.Y.L",
+      "face": "https://i0.hdslb.com/bfs/face/bb346181aadab924e7058a206392ce2a0c947430.jpg"
     },
     "stat": {
-      "view": 166946,
-      "like": 14464,
-      "danmaku": 1547
+      "view": 289778,
+      "like": 37981,
+      "danmaku": 888
     },
-    "tname": "单机游戏",
-    "pubdate": 1796448133,
+    "tname": "手机游戏",
+    "pubdate": 1796529600,
+    "rcmd_reason": "1万分享"
+  },
+  {
+    "bvid": "BV1NjkkzDE62",
+    "title": "“当你背起母亲那一刻，就已经是你的成人礼了”",
+    "desc": "这一期我不求别的，满屏：爷们！！走起！！！",
+    "pic": "http://i2.hdslb.com/bfs/archive/2a1984c8cea4da11ef0c666613ba3a3592d923ee.jpg",
+    "duration": 703,
+    "owner": {
+      "name": "比比老师",
+      "face": "https://i2.hdslb.com/bfs/face/376af120f5bc3d3c31840db0ff3030bc8a3725f5.jpg"
+    },
+    "stat": {
+      "view": 929930,
+      "like": 62884,
+      "danmaku": 1434
+    },
+    "tname": "搞笑",
+    "pubdate": 1796464800,
     "rcmd_reason": ""
-  },
-  {
-    "bvid": "BV1eTkxzQEo7",
-    "title": "《原神》7.3版本PV：「她所眷爱的世界」",
-    "desc": "请不要轻易吐露你的爱，因它如风中霜雪，不留形迹。\n请将你的爱奉予世界，因它是自由的雪绒，不为取悦高天而生。\n \n中文CV：\n「生之执政」纳贝里士——狄菲菲\n「公鸡」普契涅拉——王肖兵\n沃雅妮莎——苏婉\n空——鹿喑\n达妮卡——朱婧\n安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——刘校妤\n「永恒超验统辖矩阵」——多多\n薇斯纳——龟娘\n「丑角」皮耶罗——符冲\n派蒙——多多\n荧——宴宁\n\n日文CV：\n「生之执政」纳贝里士——山口由里子\n「公鸡」普契涅拉——长\n沃雅妮莎——伊藤加奈惠\n空——堀江瞬\n达妮卡——原由实\n安娜丝",
-    "pic": "http://i0.hdslb.com/bfs/archive/a5c087d747aca5de5a059408d50d00aceee0dc5e.jpg",
-    "duration": 1273,
-    "owner": {
-      "name": "原神",
-      "face": "https://i2.hdslb.com/bfs/face/853c4a846793dfbdafd8f16a40d6d8065bdb7c6f.jpg"
-    },
-    "stat": {
-      "view": 3059633,
-      "like": 223515,
-      "danmaku": 26125
-    },
-    "tname": "MV",
-    "pubdate": 1796388600,
-    "rcmd_reason": "百万播放"
   }
 ],
   podcast: []
