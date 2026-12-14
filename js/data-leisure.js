@@ -1,125 +1,87 @@
-// 课后时间数据 - 自动生成于 2026-12-13 15:06
+// 课后时间数据 - 自动生成于 2026-12-14 16:26
 // 数据来源：B站热门视频 + 小宇宙播客榜单
 const leisureData = {
-  updateTime: '2026-12-13 15:06',
+  updateTime: '2026-12-14 16:26',
   bilibili: [
   {
-    "bvid": "BV1qTyMz1EKj",
-    "title": "被嫌弃的番茄的一生：它到底背过多少黑锅？",
-    "desc": "冰箱可以没肉，但不能没番茄，谁还没被番茄救过场呢？它生吃酸甜爆汁，下锅提味增鲜，熬酱、炖肉都是好手。百搭好吃都是真的，可一颗血统纯正的正经浆果，怎么就混成了“蔬菜”呢？\n参考文献：\n[1]Bitting A W. Experiments on the spoilage of tomato ketchup[M]. anboco, 2016.\n[2]Razifard H, Ramos A, Della Valle A L, et al. Genomic evidence for complex domesti",
-    "pic": "http://i1.hdslb.com/bfs/archive/ab71164a460accf08fd3baeb2e6b1f4d24ed2fd4.jpg",
-    "duration": 415,
+    "bvid": "BV1qPCFzQEBR",
+    "title": "b 站 热 度 年 度 总 结 ★【年度套娃2026】",
+    "desc": "恭喜你发现b站隐藏功能~\n做年度套娃的第八年，今年的热闹程度一半是AI，一半是夺冠，所以视频的数量和时长都远超前几年，累死...烧了五位数的积分，AE崩溃了无数次，但是看着这一年无比伟大的时间线，屏幕前的我也由衷感到喜悦，熙熙攘攘的2026，我大概一辈子也不会忘记你了。\n最后，希望这有限的14分钟能给你带来无限的快乐，我在2027年等着你★",
+    "pic": "http://i0.hdslb.com/bfs/archive/5ea0f78458f61abfd7d590b2afda799dd13628f2.jpg",
+    "duration": 843,
     "owner": {
-      "name": "大圆镜科普",
-      "face": "https://i0.hdslb.com/bfs/face/9c34ee4b8041dd6f2139c52287c8d34a0a42f230.jpg"
+      "name": "高坂大芥末",
+      "face": "https://i2.hdslb.com/bfs/face/5d8cba281aa265c74518e28a623d0063019338d0.jpg"
     },
     "stat": {
-      "view": 1282285,
-      "like": 92004,
-      "danmaku": 1362
+      "view": 994221,
+      "like": 149305,
+      "danmaku": 10241
     },
-    "tname": "科学科普",
-    "pubdate": 1797120317,
+    "tname": "影视剪辑",
+    "pubdate": 1797220800,
+    "rcmd_reason": "14万点赞"
+  },
+  {
+    "bvid": "BV13RCCzqEUX",
+    "title": "断眉劝你别读博",
+    "desc": "参考文献：\n【1】Charlie Puth.《We Don't Talk Anymore》EP, 2016.\n【2】查理·普斯. Live Lounge受邀演出, 伦敦, 2016.",
+    "pic": "http://i1.hdslb.com/bfs/archive/733e2f91475dc6c3a9833801276be3dbb0f46eac.jpg",
+    "duration": 197,
+    "owner": {
+      "name": "馄饨皮茄总",
+      "face": "https://i0.hdslb.com/bfs/face/a095b7ee966b03e9873f547851a315940885ab28.jpg"
+    },
+    "stat": {
+      "view": 3001810,
+      "like": 327715,
+      "danmaku": 975
+    },
+    "tname": "音乐现场",
+    "pubdate": 1797160602,
     "rcmd_reason": "百万播放"
   },
   {
-    "bvid": "BV13CCqzDEhw",
-    "title": "还原我车祸昏迷后做的梦",
-    "desc": "我已经看到了二游最高的山，最长的河，一个即将出现在F1围场赞助商的名字，一款维斯塔潘吵着要玩的游戏，一个让舒马赫也要醒来感受的奇迹，是的，《无限速》。",
-    "pic": "http://i2.hdslb.com/bfs/archive/16531192bb104ef32cffaa47588e72f211afc09f.jpg",
-    "duration": 881,
+    "bvid": "BV1MUCxzmEQy",
+    "title": "“福尔摩斯”会不会请神上身？【小约翰】",
+    "desc": "本篇为小约翰系列之柯南·道尔。",
+    "pic": "http://i1.hdslb.com/bfs/archive/aee442a1627c2199d1680780672ab3ef8ac896d4.jpg",
+    "duration": 2560,
     "owner": {
-      "name": "一只大哈鱼",
-      "face": "https://i2.hdslb.com/bfs/face/ddb74bc270af46884301fe3ea498580d8afe73de.jpg"
+      "name": "小约翰可汗",
+      "face": "https://i0.hdslb.com/bfs/face/e2e359b8f061dcc04d18c92565b881ec2774f374.jpg"
     },
     "stat": {
-      "view": 3321468,
-      "like": 214236,
-      "danmaku": 5034
+      "view": 1656123,
+      "like": 94181,
+      "danmaku": 10797
     },
-    "tname": "单机游戏",
-    "pubdate": 1796875200,
+    "tname": "人文历史",
+    "pubdate": 1797217200,
     "rcmd_reason": "百万播放"
   },
   {
-    "bvid": "BV1VGCozCEQk",
-    "title": "《洛克王国：世界》S6赛季概念PV「地图之外」首曝！",
-    "desc": "✦S6赛季概念PV「地图之外」来啦！\n\n你指着地图之外的山，说这次作伴~\nS6赛季「共绘祈愿」将于12月31日正式开启！新的冒险，我们不见不散！\n*更多赛季新内容请关注各平台官号\n\n阿官温馨提示：\n《洛克王国：世界》S6赛季「共绘祈愿」将于12月31日正式开启！\n\n▶游戏支持PC/安卓/鸿蒙/iOS多端游玩，全平台数据互通\n▶S5赛季创作者激励持续进行中：\nhttps://www.bilibili.com/blackboard/era/6BP9FC25SOPJrg9A.html",
-    "pic": "http://i1.hdslb.com/bfs/archive/219af8b6c61197dc9da1d6e7baead365de6bdb02.jpg",
-    "duration": 168,
+    "bvid": "BV1JGCQzMECs",
+    "title": "《原神》角色预告-「安娜丝塔夏：破晓」",
+    "desc": "黑夜啊！习惯了无边的苦寂，可还记得极星的光！\n \n演唱：polnalyubvi\n \n中文CV：\n安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——刘校妤\n\n日文CV：\n安娜丝塔夏·费奥多罗夫娜·雪奈茨娜娅——户松遥\n\n《原神》bilibili服下载地址： https://www.biligame.com/detail/?id=103496",
+    "pic": "http://i0.hdslb.com/bfs/archive/aa4ddb4348489af7043fc479d2dd55ac2539d062.jpg",
+    "duration": 994,
     "owner": {
-      "name": "洛克王国世界",
-      "face": "https://i1.hdslb.com/bfs/face/471e5b6c7024c5caff82109e26145c7ccc73661d.jpg"
+      "name": "原神",
+      "face": "https://i2.hdslb.com/bfs/face/853c4a846793dfbdafd8f16a40d6d8065bdb7c6f.jpg"
     },
     "stat": {
-      "view": 989661,
-      "like": 37368,
-      "danmaku": 2839
+      "view": 1734846,
+      "like": 192523,
+      "danmaku": 15182
     },
-    "tname": "网络游戏",
-    "pubdate": 1797040800,
-    "rcmd_reason": ""
-  },
-  {
-    "bvid": "BV1xsCaztEcb",
-    "title": "【纪录片】单挑荒野：火之章 01 厄瓜多尔（上）",
-    "desc": "在本集中，德爷被投放至厄瓜多尔雷文塔多火山的山坡上。这座火山自从2002年以来便持续喷发，是南美洲最活跃的火山之一。\n在这里，来自山顶的熔岩、落石与火山碎屑流时刻威胁着德爷的生命，而寒冷潮湿的天气也将造成更为严峻的生存挑战。火山灰可能污染水源，而同时，剧毒的蛇类与美洲狮也潜伏在山坡各处...",
-    "pic": "http://i0.hdslb.com/bfs/archive/19097eabefbb1f2a8d81e69a4af1836d5c48dee3.png",
-    "duration": 2003,
-    "owner": {
-      "name": "哔哩哔哩纪录片",
-      "face": "https://i2.hdslb.com/bfs/face/d655b5efeb97cb4ca5d4926bc53cddee66f429a5.jpg"
-    },
-    "stat": {
-      "view": 3976645,
-      "like": 17702,
-      "danmaku": 4016
-    },
-    "tname": "科学·探索·自然",
-    "pubdate": 1797044402,
-    "rcmd_reason": ""
-  },
-  {
-    "bvid": "BV11EyFzKEWv",
-    "title": "为什么美国宁可逼出中国自研，也要卡死英伟达？｜脱下皮衣的黄仁勋是英伟达 2.0 的启幕",
-    "desc": "好痛苦，55分钟缩减到25分钟。\n黄仁勋三部曲终章完稿啦\n三期三个不同角度的分析\n\n【BGM 版权署名】\n\"Scheming Weasel (faster version)\" Kevin MacLeod (incompetech.com)\nLicensed under Creative Commons: By Attribution 4.0 License",
-    "pic": "http://i2.hdslb.com/bfs/archive/d038fa5f786d8265c494e61e4f8df5c67324b20e.jpg",
-    "duration": 1490,
-    "owner": {
-      "name": "喵工智能KONG",
-      "face": "https://i2.hdslb.com/bfs/face/d3f0c159c976a46ce8379c532055c30c1c97159c.jpg"
-    },
-    "stat": {
-      "view": 1146714,
-      "like": 58043,
-      "danmaku": 2366
-    },
-    "tname": "单机游戏",
-    "pubdate": 1797036009,
-    "rcmd_reason": "5万点赞"
-  },
-  {
-    "bvid": "BV1EUCfzoEmC",
-    "title": "考研政治抄材料（2小时速成大题）",
-    "desc": "",
-    "pic": "http://i0.hdslb.com/bfs/archive/6895ba35a0beec94448fdb7293b7714cbaac3117.jpg",
-    "duration": 6857,
-    "owner": {
-      "name": "澄潇宇",
-      "face": "https://i1.hdslb.com/bfs/face/0b34ab39ddbe24038bf931208a6d0ef84b428fb4.jpg"
-    },
-    "stat": {
-      "view": 927259,
-      "like": 38586,
-      "danmaku": 20822
-    },
-    "tname": "校园学习",
-    "pubdate": 1797039595,
-    "rcmd_reason": "1万分享"
+    "tname": "手机游戏",
+    "pubdate": 1797220800,
+    "rcmd_reason": "百万播放"
   },
   {
     "bvid": "BV1aMyPzbEh8",
-    "title": "悟空：我留下的证据",
+    "title": "悟空：我留下的证据【AI全民制作人】",
     "desc": "悟空：我留下的证据",
     "pic": "http://i2.hdslb.com/bfs/archive/7304fe05140f411df291301cb351b6ddca72c5a8.jpg",
     "duration": 456,
@@ -128,164 +90,202 @@ const leisureData = {
       "face": "https://i2.hdslb.com/bfs/face/16c4892cd5b4ca21f23b104f5f992abceee0dded.jpg"
     },
     "stat": {
-      "view": 524476,
-      "like": 27744,
-      "danmaku": 634
+      "view": 3867030,
+      "like": 198214,
+      "danmaku": 2388
     },
     "tname": "国产原创相关",
     "pubdate": 1797065993,
-    "rcmd_reason": ""
+    "rcmd_reason": "百万播放"
   },
   {
-    "bvid": "BV1nrCizAE1Z",
-    "title": "异种危机，死亡潜伏 |《穿越火线：潜伏》 TGA 宣传视频",
-    "desc": "由Smilegate授权，That's No Moon 工作室打造，腾讯代理发行的单机新作《穿越火线：潜伏》已在各平台上线预约\n本游戏将于2027年正式发售\n\n<<<异种来袭，生者为敌>>>\n-这是以叙事驱动的第三人称战术潜行射击单机游戏，玩家将化身雇佣兵莱拉，调查给世界带来死亡阴影的“异种之谜”\n-视频内容由游戏内实机操作和过场动画录制构成\n-后续更多信息，欢迎大家关注《穿越火线：潜伏》官方账号或前往官网预约游戏：crossfire.qq.com",
-    "pic": "http://i1.hdslb.com/bfs/archive/273aab6072187e534fc8ce1f90e0e7cf853ce543.jpg",
-    "duration": 240,
+    "bvid": "BV153C1zyEvx",
+    "title": "假如你每年增长一岁，会怎样？",
+    "desc": "观众出的题。在这个世界，每个人长到 22 岁就不再长，太奶奶 15 万岁了也是 22 岁的脸，孩子几千年才添一个。只有你，每年增长一岁。20 多岁谁也看不出来，只有体检数据在变；30 岁眼角有了细纹，你成了「世界上第一个变老的人」。路人以为你病了，法律里没有退休这一条，别人做什么都能拖上几千年，只有你的时间会用完。她和你同岁，一直停在 22 岁，陪你走到最后。\n背景音乐：Flash Funk（英雄联盟 / Marshmello）",
+    "pic": "http://i1.hdslb.com/bfs/archive/65bb8b887c965c6316c373a62192be7441ee57ed.jpg",
+    "duration": 220,
     "owner": {
-      "name": "穿越火线潜伏",
-      "face": "https://i1.hdslb.com/bfs/face/ef57f18cf1badd1940523d807510641f11f5707f.jpg"
+      "name": "永恒世界服务器",
+      "face": "https://i2.hdslb.com/bfs/face/f534aeabfc693401ba3bb34904e861eb68a75832.jpg"
     },
     "stat": {
-      "view": 5313707,
-      "like": 63211,
-      "danmaku": 533
+      "view": 3038069,
+      "like": 165880,
+      "danmaku": 3319
     },
-    "tname": "单机游戏",
-    "pubdate": 1796960476,
-    "rcmd_reason": ""
+    "tname": "综合",
+    "pubdate": 1797148536,
+    "rcmd_reason": "百万播放"
   },
   {
-    "bvid": "BV1qdyczfEPu",
-    "title": "酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒酒",
-    "desc": "半场开香槟其实是因为其他酒喝完了吧...\n（第一次尝试这种类型二创，如有不当还望见谅orz）",
-    "pic": "http://i1.hdslb.com/bfs/archive/f11d3b6d4c5b3a8827954e7b9790bc6c31b118e4.jpg",
-    "duration": 110,
+    "bvid": "BV1sXC2zvEsN",
+    "title": "【真人版】假如绝区零里也有短视频",
+    "desc": "参考文献：\n不知名远古视频\n奶娃战斗脸\n薛然\n是凤姐（嘴替版）\n不知名ai搞笑视频\nzmjjkk\nchevy演唱会\n玉芬呀玉芬\n疚刃-若不是你突然闯进我生活\n某些人第一次带女孩子回家\n陌轩音乐-朋友的酒DJ\nAIGC-seth-丘比特眷顾的爱情",
+    "pic": "http://i1.hdslb.com/bfs/archive/195d4ba587b22925345400be855c625e4be62fc7.jpg",
+    "duration": 217,
     "owner": {
-      "name": "LobotD轩轩轩儿",
-      "face": "https://i1.hdslb.com/bfs/face/4f9410ee9cff58005ff8e334baed61dd07e16572.jpg"
+      "name": "橙絮搅拌机",
+      "face": "https://i1.hdslb.com/bfs/face/ed73988f4aeb9d4082329c4da8e8de223aa3921e.jpg"
     },
     "stat": {
-      "view": 890697,
-      "like": 102938,
-      "danmaku": 433
+      "view": 690264,
+      "like": 55536,
+      "danmaku": 308
     },
-    "tname": "同人·手书",
-    "pubdate": 1797052228,
-    "rcmd_reason": "10万点赞"
-  },
-  {
-    "bvid": "BV1X8yNzAEhP",
-    "title": "救援者反被遇难家属告上法庭，4.21秦岭徒步穿越事件",
-    "desc": "4人违规穿越秦岭光鹿跑兵冰路线，其中两人先后遇难。遗体在第二天中午被救援队找到。可让人没想到的是，其中一名遇难者的家属把两名幸存的同行者、一名牵头联络的救援者、一支参与搜救的公益救援队、以及当地保护区管理机构一并告上了法庭，共索赔155万。这起事故究竟是怎么回事？法院最后又是怎么判的呢？",
-    "pic": "http://i2.hdslb.com/bfs/archive/5bd5a35c25b3bef7d7cea1b9432de673dae00d5e.jpg",
-    "duration": 1128,
-    "owner": {
-      "name": "神秘园",
-      "face": "https://i0.hdslb.com/bfs/face/97df512c31b322245934bfbd23613510d2203d11.jpg"
-    },
-    "stat": {
-      "view": 933650,
-      "like": 53703,
-      "danmaku": 9565
-    },
-    "tname": "影视杂谈",
-    "pubdate": 1797116400,
+    "tname": "综合",
+    "pubdate": 1797163403,
     "rcmd_reason": "5万点赞"
   },
   {
-    "bvid": "BV1x7ywzyEJ9",
-    "title": "【独家】牧神记 第113集 父与子",
-    "desc": "树中人画地为牢，父子相逢不相见",
-    "pic": "http://i2.hdslb.com/bfs/archive/42b9d906fc4b6f8455a165b47609b4d4c200893a.png",
-    "duration": 1301,
+    "bvid": "BV1vzCtzaECm",
+    "title": "如何造假一件国宝？",
+    "desc": "-",
+    "pic": "http://i1.hdslb.com/bfs/archive/cb6116628b927a418c34e6b02796284b895250d3.jpg",
+    "duration": 547,
     "owner": {
-      "name": "哔哩哔哩国创",
-      "face": "https://i2.hdslb.com/bfs/face/ae8149db0fe146563cdbf7ff346eb9bb3dc25a12.jpg"
+      "name": "南翔",
+      "face": "https://i0.hdslb.com/bfs/face/2da1f87463a28f49d6bffdb75ae8ee9ffc7fc13f.jpg"
     },
     "stat": {
-      "view": 1696671,
-      "like": 23390,
-      "danmaku": 3952
+      "view": 2734545,
+      "like": 359833,
+      "danmaku": 1984
     },
-    "tname": "国产动画",
-    "pubdate": 1797130802,
+    "tname": "短片",
+    "pubdate": 1796984481,
+    "rcmd_reason": "百万播放"
+  },
+  {
+    "bvid": "BV1fqCRzmE6u",
+    "title": "突发：DeepSeek 正式发布新模型 DeepSeek-V4.1-Flash-1214",
+    "desc": "",
+    "pic": "http://i2.hdslb.com/bfs/archive/51b222c9b3ca01e59b10e961ea730bd490cd3238.jpg",
+    "duration": 141,
+    "owner": {
+      "name": "橘鸦Juya",
+      "face": "https://i0.hdslb.com/bfs/face/afa12816f678f482a7333289d82437208b8d8cbf.jpg"
+    },
+    "stat": {
+      "view": 419925,
+      "like": 11170,
+      "danmaku": 431
+    },
+    "tname": "日常",
+    "pubdate": 1797249540,
     "rcmd_reason": ""
   },
   {
-    "bvid": "BV1wQyAz3ELp",
-    "title": "我体验了美国华人警察的一天！随时准备清空弹夹？",
-    "desc": "感谢王哥@王真多  的帮助！\n美国系列下一期，美国底层街区真实的一天。谁在陷入深渊，谁在走向正途？",
-    "pic": "http://i1.hdslb.com/bfs/archive/ba7de80d985e650fca56c9e82dbff6de9648b5ac.jpg",
-    "duration": 1339,
+    "bvid": "BV1GkCtz8Ed3",
+    "title": "根据本侦探推测，死者背后中了四枪明显是自杀",
+    "desc": "点个关注再走啊!",
+    "pic": "http://i2.hdslb.com/bfs/archive/8d27179228ced5f06767e0fef1a18365605f0cf8.jpg",
+    "duration": 636,
     "owner": {
-      "name": "康哟喂",
-      "face": "https://i2.hdslb.com/bfs/face/1083606d23161d330065988fa26d22873df60f25.jpg"
+      "name": "瓶子君152",
+      "face": "https://i1.hdslb.com/bfs/face/c894b369f73e720da9c350a487f3cd8cd8349986.jpg"
     },
     "stat": {
-      "view": 2623005,
-      "like": 72970,
-      "danmaku": 5509
+      "view": 341369,
+      "like": 37716,
+      "danmaku": 695
+    },
+    "tname": "单机游戏",
+    "pubdate": 1797221100,
+    "rcmd_reason": ""
+  },
+  {
+    "bvid": "BV1NwyAzyE5s",
+    "title": "异人之下游戏｜代言人彭于晏｜千招万式，唯有「纯」字",
+    "desc": "12月14日，异人之下游戏预下载正式开启。\n代言人彭于晏，以「纯」入局。\n临敌有千变，心中无二念，是为「纯」。\n \n12月17日，邀诸位高手，\n竞技场上一决高下。\n\n——异人之下游戏预下载已开启——\n\n▶游戏预约里程碑已突破6000万！已预约玩家在风起赛季内完成下载并注册角色后，即可获得异人【夏禾】、异人【张楚岚(绛宫雷)】；更有装束福利：【夏禾】装束，【诸葛青】装束等你领取！\n \n▶12月17日异人之下游戏中式高纯度竞技场相见！\n\n前往预下载：\nhttps://www.biligame.com/deta",
+    "pic": "http://i1.hdslb.com/bfs/archive/2cb19c03c6409a94a713d73a2eb84548ddbe645e.jpg",
+    "duration": 134,
+    "owner": {
+      "name": "异人之下游戏",
+      "face": "https://i2.hdslb.com/bfs/face/bb3cf0be4cf3df3841f74410fc375e97335c3b28.jpg"
+    },
+    "stat": {
+      "view": 1152009,
+      "like": 39376,
+      "danmaku": 392
+    },
+    "tname": "影视剪辑",
+    "pubdate": 1797213600,
+    "rcmd_reason": ""
+  },
+  {
+    "bvid": "BV18DCDzpEkE",
+    "title": "【自制ai动画】聊斋系列之《陆判》（下）",
+    "desc": "本片取材自《聊斋志异》陆判\n我的妈呀，陆判下终于来了，我终于做完了！\n陆判下的改动很大，基本上是把原著都改了，毕竟原著就只是个古代爽文嘛，既然是按照批判讽刺的意向去做的，就一定要改的，不过对朱尔旦来说还是爽文。\n陆判下的内容大概就是，\n朱尔旦携发妻赴护国寺上香，恰遇所换之头的亲人——吏部侍郎李大人夫妇；此头原属侍郎千金，千金死前与安王爷关系非同一般。时官场朝廷已极度腐败，安王爷抢夺官员妻子亦不鲜见。朱尔旦在贪婪与算计心驱使下卖妻求荣、换官发财，仕途从此通达，反使官场更加腐败溃烂，民不聊生，叛乱四起。天台上",
+    "pic": "http://i1.hdslb.com/bfs/archive/43a82c8eaf0d1aea05cf3a1d6b7042f22ad36cac.jpg",
+    "duration": 1004,
+    "owner": {
+      "name": "古卷残灯",
+      "face": "https://i2.hdslb.com/bfs/face/f8fba6350488111aa5d6ec613ec249d353badf0c.jpg"
+    },
+    "stat": {
+      "view": 339399,
+      "like": 30408,
+      "danmaku": 1875
+    },
+    "tname": "影视剪辑",
+    "pubdate": 1797222453,
+    "rcmd_reason": ""
+  },
+  {
+    "bvid": "BV1QByTzvEAq",
+    "title": "我没回去之前，你们真的是在胡乱吃鱼#老外#让老外感受中国文化",
+    "desc": "-",
+    "pic": "http://i0.hdslb.com/bfs/archive/fcde56fd533b2a0afa8722804ae328efff7868a1.jpg",
+    "duration": 48,
+    "owner": {
+      "name": "有个同事叫亚当",
+      "face": "https://i2.hdslb.com/bfs/face/146ad5054c514220d5605628f82c52e032685eb3.jpg"
+    },
+    "stat": {
+      "view": 1683437,
+      "like": 132903,
+      "danmaku": 1410
+    },
+    "tname": "日常",
+    "pubdate": 1797125978,
+    "rcmd_reason": ""
+  },
+  {
+    "bvid": "BV1iGCmzQEPQ",
+    "title": "登登三人行-聊聊黄仁勋",
+    "desc": "",
+    "pic": "http://i0.hdslb.com/bfs/archive/c7d341d0dc7f487ae2bbfee3f49229cd480b81ad.jpg",
+    "duration": 7396,
+    "owner": {
+      "name": "窦文涛的聊客",
+      "face": "https://i0.hdslb.com/bfs/face/2177958be970698fe54a666ae67c3f0210c5103a.jpg"
+    },
+    "stat": {
+      "view": 186302,
+      "like": 9118,
+      "danmaku": 2595
+    },
+    "tname": "人文历史",
+    "pubdate": 1797238800,
+    "rcmd_reason": ""
+  },
+  {
+    "bvid": "BV1okCXziEv2",
+    "title": "一个人去锦州溜达，3天吃了3顿烧烤认识了10个人",
+    "desc": "",
+    "pic": "http://i1.hdslb.com/bfs/archive/929dc4a4fd4f268289db338bd6317cb8901a7580.jpg",
+    "duration": 3548,
+    "owner": {
+      "name": "赖导AboutLai",
+      "face": "https://i2.hdslb.com/bfs/face/681490e6600ee52089320ed4e5bc6cae7771b4cb.jpg"
+    },
+    "stat": {
+      "view": 203839,
+      "like": 19560,
+      "danmaku": 3639
     },
     "tname": "出行",
-    "pubdate": 1797073471,
-    "rcmd_reason": "百万播放"
-  },
-  {
-    "bvid": "BV1R6Czz8EZZ",
-    "title": "《癫佬外传2》一口气纯享版【AI全民制作人】",
-    "desc": "",
-    "pic": "http://i2.hdslb.com/bfs/archive/39d0d0838ffbea219ff655019f49817c00140688.jpg",
-    "duration": 4519,
-    "owner": {
-      "name": "阿猫阿狗AIGC",
-      "face": "https://i2.hdslb.com/bfs/face/59ab3a28412a796032b8121d0b9326d0573037a8.jpg"
-    },
-    "stat": {
-      "view": 1284495,
-      "like": 27190,
-      "danmaku": 769
-    },
-    "tname": "小剧场",
-    "pubdate": 1796872801,
-    "rcmd_reason": "百万播放"
-  },
-  {
-    "bvid": "BV1VpC7zYE81",
-    "title": "大学生vsAI，谁能获胜！？",
-    "desc": "感谢同学们热情参演！！千问办公实在是太好用了！所有AI队内容均为千问办公实现！！欢迎体验！\n部分剧情为预设脚本请勿刻意代入~\n短剧剧情参考：@周星伦ZHOU  （这个世界就没有低调的黑客！！）",
-    "pic": "http://i1.hdslb.com/bfs/archive/7f78cc9983ae4abacd8a1a97497b7ce6a54e4467.jpg",
-    "duration": 895,
-    "owner": {
-      "name": "FoFTG",
-      "face": "https://i1.hdslb.com/bfs/face/e4e86e44025e82d20e195d69a2f880531b5f2371.jpg"
-    },
-    "stat": {
-      "view": 768700,
-      "like": 25832,
-      "danmaku": 864
-    },
-    "tname": "计算机技术",
-    "pubdate": 1796983200,
-    "rcmd_reason": ""
-  },
-  {
-    "bvid": "BV1k3CHz4EhM",
-    "title": "【独家】《镇魂街 第五季》第2集 风林火山【12月国创】",
-    "desc": "曹焱兵同伴驰援水云街，风林火山四道战火齐燃！",
-    "pic": "http://i2.hdslb.com/bfs/archive/850b340b3dcb4ba57c1ae3e63c04172d8a5d30c5.png",
-    "duration": 2122,
-    "owner": {
-      "name": "哔哩哔哩国创",
-      "face": "https://i2.hdslb.com/bfs/face/ae8149db0fe146563cdbf7ff346eb9bb3dc25a12.jpg"
-    },
-    "stat": {
-      "view": 1702795,
-      "like": 20576,
-      "danmaku": 6003
-    },
-    "tname": "国产动画",
-    "pubdate": 1796958002,
+    "pubdate": 1797242400,
     "rcmd_reason": ""
   }
 ],
